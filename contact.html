@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Card</title>
+    <style>
+        html, body {
+            height: 100%;
+            margin: 0;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: #708090; /* lightslategray */
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Navigasi */
+        nav {
+            text-align: center;
+            padding: 15px;
+            background-color: white;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        nav a {
+            margin: 0 20px;
+            text-decoration: none;
+            color: #545454;
+            font-weight: 600;
+            font-size: 45px; /* Ukuran font navigasi dirapikan */
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: lightgray;
+        }
+
+        /* Area Utama */
+        .main-content {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Box Kartu Kontak */
+        .contact-card {
+            background-color: #ffffff;
+            padding: 40px 50px;
+            border-radius: 15px;
+            /* Box shadow dengan rona warna lightslategray */
+            box-shadow: 0 10px 25px rgba(47, 54, 64, 0.3);
+            text-align: left;
+            width: 100%;
+            max-width: 400px;
+        }
+
+        .contact-card h2 {
+            margin-top: 0;
+            color: #2d3748;
+            text-align: center;
+            margin-bottom: 25px;
+            font-size: 24px;
+        }
+
+        /* Layout Grid untuk Detail Kontak */
+        .kontak-info {
+            display: grid;
+            grid-template-columns: 100px 20px auto; /* Lebar kolom diperjelas */
+            align-items: center;
+            gap: 15px 0;
+            font-size: 16px;
+            color: #4a5568;
+        }
+
+        .label {
+            font-weight: 600;
+            color: #708090;
+        }
+
+        .titik-dua {
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .value {
+            word-break: break-all; /* Agar email panjang tidak keluar box */
+        }
+
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">home</a>
+        <a href="about.html">about</a>
+        <a href="contact.html">contact</a>
+    </nav>
+
+    <div class="main-content">
+        <!-- Box Shadow diterapkan pada div ini -->
+        <div class="contact-card">
+            <h2>Contact Info</h2>
+            
+            <div class="kontak-info">
+                <span class="label">Nomor HP</span>
+                <span class="titik-dua">:</span>
+                <span class="value">085292928373</span>
+
+                <span class="label">Email</span>
+                <span class="titik-dua">:</span>
+                <strong class="value">shiori@gmail.com</strong>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

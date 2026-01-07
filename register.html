@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 40px;
+            padding: 20px;
+            background-color: #989898;
+            /* Flexbox untuk memastikan seluruh konten utama rapi */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* Container untuk tombol login/signup di atas box */
+        .header-buttons {
+            width: 100%;
+            max-width: 590px; /* Menyesuaikan lebar box + padding */
+            text-align: right;
+            margin-bottom: 7px; /* Jarak 7px ke box tengah sesuai permintaan */
+        }
+
+        .masuk {
+            display: inline-block;
+            text-decoration: none;
+            color: rgb(93, 93, 93);
+            background-color: white;
+            padding: 8px 20px;
+            border-radius: 5px;
+            font-size: 14px;
+            transition: 0.3s;
+            margin-left: 5px;
+        }
+
+        .masuk:hover {
+            background-color: #5a6a7a;
+            color: white;
+        }
+
+        form {
+            background-color: #fff0f0;
+            padding: 60px; /* Padding besar agar box terlihat luas */
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            width: 100%;
+            max-width: 400px; /* Ukuran box tengah */
+            
+            /* Membuat isi form rapi di tengah */
+            display: flex;
+            flex-direction: column;
+            gap: 15px; /* Jarak antar elemen di dalam form */
+        }
+
+        .input-group {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        /* Mengubah input menjadi terlihat seperti tombol/field yang rapi */
+        input[type="text"], 
+        input[type="password"] {
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+            outline: none;
+        }
+
+        /* Tombol submit utama */
+        button[type="submit"] {
+            margin-top: 10px;
+            padding: 12px;
+            background-color: #5a6a7a;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        button[type="submit"]:hover {
+            background-color: #333;
+        }
+
+        label {
+            font-weight: bold;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Tombol di atas box dengan jarak 7px -->
+    <div class="header-buttons">
+        <a class="masuk" href="login.html">login</a>
+        <a class="masuk" href="register.html">sign up</a>
+    </div>
+
+    <!-- Box Form Tengah -->
+    <form action="#" method="POST">
+        <h2 style="text-align: center; margin-bottom: 20px;">Sign Up</h2>
+        
+        <div class="input-group">
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" placeholder="Masukkan Username" required>
+        </div>
+
+        <div class="input-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="Masukkan Password" required>
+        </div>
+
+        <button type="submit">DAFTAR SEKARANG</button>
+    </form>
+
+</body>
+</html>

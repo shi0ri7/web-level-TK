@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home</title>
+    <style>
+        /* Reset dan tata letak dasar */
+        html, body {
+            height: 100%;
+            margin: 0;
+           background-color: lightslategray;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            flex-direction: column; /* Mengatur susunan dari atas ke bawah */
+        }
+
+        /* 1. Navigasi di bagian atas */
+        nav {
+            text-align: center;
+            padding: 20px;
+            background-color: white;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            font-size: 45px;
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: lightslategray;
+            font-weight: bold;
+           transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: lightgray;
+        }
+
+        /* 2. Area Utama agar Box di tengah */
+        .main-content {
+            flex: 1; /* Mengambil sisa ruang layar */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Box diperbesar (Width dinaikkan) */
+        .card-wrapper {
+            width: 400px; /* Ukuran box lebih besar dari sebelumnya */
+        }
+
+        .card {
+            background-color: white;
+            padding: 30px; /* Padding ditambah agar lebih lega */
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-left: 8px solid lightslategray;
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: #333;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 10px;
+            font-size: 24px;
+        }
+
+        .info-item {
+            margin: 15px 0;
+            font-size: 18px; /* Ukuran teks diperbesar */
+            color: #555;
+        }
+
+        .label {
+            font-weight: bold;
+            color: lightslategray;
+            display: inline-block;
+            width: 80px;
+        }
+
+        .hobi-tag {
+            background-color: #e2e8f0;
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-size: 16px;
+        }
+
+        /* 3. Tombol Learn More di bawah kiri box */
+        .learn-more {
+            display: inline-block;
+            margin-top: 15px;
+            text-decoration: none;
+            color: rgb(93, 93, 93);
+            background-color: white;
+            padding: 8px 20px;
+            border-radius: 5px;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .learn-more:hover {
+            background-color: #5a6a7a;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigasi Atas -->
+    <nav>
+        <a href="#">home</a>
+        <a href="about.html">about</a>
+        <a href="contact.html">contact</a>
+    </nav>
+
+    <!-- Konten Tengah -->
+    <div class="main-content">
+        <div class="card-wrapper">
+            <div class="card">
+                <h3>Profil Saya</h3>
+                
+                <div class="info-item">
+                    <span class="label">Nama</span>: Sadrina Azikra
+                </div>
+
+                <div class="info-item">
+                    <span class="label">TTL</span>: 11 November 2011
+                </div>
+
+                <div class="info-item">
+                    <span class="label">Hobi</span>: <span class="hobi-tag">Membaca</span>
+                </div>
+            </div>
+
+            <!-- Learn More di bawah box bagian kiri -->
+            <a href="learn.html" class="learn-more">learnmore</a>
+        </div>
+    </div>
+
+</body>
+</html>

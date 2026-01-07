@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* CSS TAMBAHAN AGAR PAS SELAYAR */
+        html, body {
+            height: 100%; /* Memastikan tinggi halaman penuh */
+            margin: 0;
+            overflow: hidden; /* Mencegah scrollbar muncul */
+        }
+
+        body {
+            background-color: lightslategray;
+            text-align: center;
+            font-family: sans-serif;
+            font-size: 24px;
+            color: white;
+            display: flex;
+            flex-direction: column; /* Mengatur susunan ke bawah */
+        }
+
+        nav {
+            text-align: center;
+            padding: 20px;
+            background-color: white;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            font-size: 45px;
+            flex-shrink: 0; /* Navigasi tetap di atas */
+        }
+
+        /* Container baru agar konten di bawah nav berada di tengah layar */
+        .main-wrapper {
+            flex: 1; /* Mengambil sisa ruang layar */
+            display: flex;
+            flex-direction: column;
+            justify-content: center; /* Tengah vertikal */
+            align-items: center;    /* Tengah horizontal */
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: lightslategray;
+            font-weight: bold;
+             transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: lightgray;
+        }
+
+        .rin {
+            margin: 0 auto;
+            width: 200px;
+            height: 200px;
+        }
+
+        .rin img {
+            width: 100%;
+            height: auto;
+        }
+
+        h1 {
+            margin-top: 40px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .paragraf {
+            width: 60%;
+            margin: 0 auto;
+            text-align: left;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+
+   <nav>
+     <a href="index.html">home</a>
+     <a href="about.html">about</a>
+     <a href="contact.html">contact</a>
+   </nav>
+
+    <!-- Pembungkus agar konten ini pas di tengah sisa layar -->
+    <div class="main-wrapper">
+        <div class="rin">
+            <img src="rin.png" alt="rin">
+        </div>
+
+        <h1>halo, kenalin gua sadrina azikra</h1>
+
+        <div class="paragraf">
+            <p>ini projek yang gua buat yaitu website tingkat "TK" bagi gua yaitu web profil disini. gua sedang buat tantangan untuk membuat web dgn beberapa tingkat mulai dari tk-kuliah semester 1-5, dan di setiap tingkatannya pula terdiri dari bahasa pemograman mulai dari yang sederhana-profesional tergantung tingkatannya </p>
+        </div>
+    </div>
+
+</body>
+</html>
